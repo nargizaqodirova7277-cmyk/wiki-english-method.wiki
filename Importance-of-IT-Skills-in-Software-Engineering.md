@@ -1,4 +1,4 @@
-
+# Importance of IT Skills in Software Engineering
 
 This page helps students explore the topic step by step before writing. The tasks are differentiated to support different levels of learners in a wiki-based environment.
 
@@ -178,4 +178,4 @@ Requirements:
 
 ## Teacher’s Note
 
-This activity is designed using a differentiated, scaffolded, and ESP-oriented approach. Students move from vocabulary recognition to guided writing and finally to independent expression. Wiki-based collaboration ensures interaction, feedback, and active learning. bu prosta tursin, javob yozma 
+This activity is designed using a differentiated, scaffolded, and ESP-oriented approach. Students move from vocabulary recognition to guided writing and finally to independent expression. Wiki-based collaboration ensures interaction, feedback, and active learning. 

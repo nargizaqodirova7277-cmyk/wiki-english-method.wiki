@@ -80,22 +80,26 @@ This activity helps students understand how IT concepts are connected.
 
 ### Concept Map
 
-IT Skills  
-│  
-├── Technology  
-│   ├── Software  
-│   ├── Data  
-│   └── Internet  
-│  
-├── Human Skills  
-│   ├── Communication  
-│   ├── Teamwork  
-│   └── Problem-solving  
-│  
-└── Professional Impact  
-    ├── Career  
-    ├── Innovation  
-    └── Job Opportunities  
+## Concept Map
+
+```
+IT Skills
+│
+├── Technology
+│   ├── Software
+│   ├── Data
+│   └── Internet
+│
+├── Human Skills
+│   ├── Communication
+│   ├── Teamwork
+│   └── Problem-solving
+│
+└── Professional Impact
+    ├── Career
+    ├── Innovation
+    └── Job Opportunities
+```
 
 ---
 

@@ -72,15 +72,72 @@ Answer the questions:
 
 ---
 
+## Conceptual Mapping (Wiki Step-by-Step)
+
+This activity helps students understand how IT concepts are connected.
+
+---
+
+### Concept Map
+
+IT Skills  
+│  
+├── Technology  
+│   ├── Software  
+│   ├── Data  
+│   └── Internet  
+│  
+├── Human Skills  
+│   ├── Communication  
+│   ├── Teamwork  
+│   └── Problem-solving  
+│  
+└── Professional Impact  
+    ├── Career  
+    ├── Innovation  
+    └── Job Opportunities  
+
+---
+
+### Task (Step-by-Step)
+
+Step 1: Study the concept map.  
+Step 2: Add one new concept (e.g., Cybersecurity).  
+Step 3: Create a logic chain.  
+
+Example:  
+Data → Protection → Cybersecurity  
+
+Step 4: Write 1–2 sentences explaining your connection.
+
+---
+
+### Rules
+
+- Each student must add one concept  
+- Use at least 2 IT-related words  
+- Keep your explanation simple  
+
+---
+
+### Goal
+
+- Understand relationships between IT concepts  
+- Organize ideas logically  
+- Prepare for writing (Level 3)
+
+---
+
 ## Differentiated Tasks
 
 ### Level 1 — Basic
 
 - Match words and meanings  
 - Choose correct IT words  
-- Complete sentences:
+- Complete sentences (use the word bank):
 
-Examples:  
+Word bank: learn, connect, solve, build  
+
 - IT skills help students to ______  
 - Technology is important because ______  
 
@@ -104,7 +161,7 @@ Examples:
 
 - Give 2 reasons why students need IT skills  
 - Give 1 real-life example  
-- Write a short paragraph (80–100 words)
+- Write a short paragraph (60–80 words)
 
 ---
 
@@ -178,4 +235,4 @@ Requirements:
 
 ## Teacher’s Note
 
-This activity is designed using a differentiated, scaffolded, and ESP-oriented approach. Students move from vocabulary recognition to guided writing and finally to independent expression. Wiki-based collaboration ensures interaction, feedback, and active learning. 
+This activity is designed using a differentiated, scaffolded, and ESP-oriented approach. Students move from vocabulary recognition to conceptual mapping, guided writing, and independent expression. Wiki-based collaboration ensures interaction, feedback, and active learning.

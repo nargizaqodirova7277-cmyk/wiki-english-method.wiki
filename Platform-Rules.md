@@ -5,27 +5,27 @@
 
 <br>
 
-<img src="https://img.shields.io/badge/-Rule_1:_Individual_Workspace-EE5253?style=flat&logo=lock&logoColor=white" height="35">
+<img src="https://img.shields.io/badge/-Rule_1:_Your_Own_Page-EE5253?style=flat&logo=lock&logoColor=white" height="35">
 <br>
-<sub><b>Prompt:</b> Har bir talaba faqat o'z shaxsiy sahifasida topshiriq bajaradi. Boshqa joyga yozmang!</sub>
+<sub>Each student works on their own page. <br><i>(Har bir talaba faqat o'z sahifasida ishlaydi).</i></sub>
 
 <br><br>
 
-<img src="https://img.shields.io/badge/-Rule_2:_No_Unauthorized_Edits-FF1212?style=flat&logo=probot&logoColor=white" height="35">
+<img src="https://img.shields.io/badge/-Rule_2:_No_Changes-FF1212?style=flat&logo=probot&logoColor=white" height="35">
 <br>
-<sub><b>Prompt:</b> Boshqa o'quvchilarning matnlarini o'chirish yoki ruxsatsiz o'zgartirish qat'iyan man etiladi.</sub>
+<sub>Do not edit other students’ pages. <br><i>(Boshqa talabalarning sahifasini o'zgartirish qat'iyan man etiladi).</i></sub>
 
 <br><br>
 
-<img src="https://img.shields.io/badge/-Rule_3:_Constructive_Peer_Review-10AC84?style=flat&logo=handshake&logoColor=white" height="35">
+<img src="https://img.shields.io/badge/-Rule_3:_Good_Feedback-10AC84?style=flat&logo=handshake&logoColor=white" height="35">
 <br>
-<sub><b>Prompt:</b> Sherigingizga feedback yozganda hurmat saqlang, 1 ta yutuq va 1 ta aniq taklif bering.</sub>
+<sub>Give respectful and useful feedback. <br><i>(Bir-biringizga foydali va hurmat bilan izoh yozing).</i></sub>
 
 <br><br>
 
-<img src="https://img.shields.io/badge/-Rule_4:_Strict_Academic_Honesty-9C88FF?style=flat&logo=readme&logoColor=white" height="35">
+<img src="https://img.shields.io/badge/-Rule_4:_Follow_Instructions-9C88FF?style=flat&logo=googletasks&logoColor=white" height="35">
 <br>
-<sub><b>Prompt:</b> Ko'chirmachilik (plagiat) qilmang. O'z fikringizni IT terminlar yordamida mustaqil yozing.</sub>
+<sub>Follow the task instructions. <br><i>(Vazifa shartlariga qadam-baqadam amal qiling).</i></sub>
 
 <br><br>
 ---

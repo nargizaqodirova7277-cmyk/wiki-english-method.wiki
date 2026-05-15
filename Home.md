@@ -1,5 +1,11 @@
 <div align="center">
 
+[![Web App](https://img.shields.io/badge/📱_INTERAKTIV_ILOVANI_OCHISH-Audio_va_Mashqlar-blue?style=for-the-badge)](https://nargizaqodirova7277-cmyk.github.io/wiki-english-method/)
+
+<br>
+</div>
+<div align="center">
+
 # 🌐 Wiki-English-Method
 **Wiki-Based English Learning for Software Engineering Students**
 

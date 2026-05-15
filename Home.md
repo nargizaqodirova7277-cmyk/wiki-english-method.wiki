@@ -7,15 +7,18 @@
 
 ### 🎛 ASOSIY MENYU
 
-[![Audio](https://img.shields.io/badge/-🎧_Audio_Lug'at:_Tinglash_uchun_bosing-FF7BAC?style=flat&logo=soundcloud&logoColor=white)](#)
+<a href="#"><img src="https://img.shields.io/badge/🎧_Audio_Lug'at-Tinglash_uchun_bosing-FF9A8B?labelColor=FFB8D2&style=flat&logo=applemusic&logoColor=white" height="45"></a>
 <br><br>
-[![Lesson 1](https://img.shields.io/badge/-📚_Lesson_1:_Importance_of_IT_Skills-54A0FF?style=flat&logo=bookmeter&logoColor=white)](https://github.com/nargizaqodirova7277-cmyk/wiki-english-method/wiki/Importance-of-IT-Skills-in-Software-Engineering)
-<br><br>
-[![How to work](https://img.shields.io/badge/-🛠_How_to_Work:_Yo'riqnoma_va_Qadamlar-44BD32?style=flat&logo=checkmarx&logoColor=white)](https://github.com/nargizaqodirova7277-cmyk/wiki-english-method/wiki/How-to-Work)
-<br><br>
-[![Rules](https://img.shields.io/badge/-⚖️_Platform_Rules:_Qoidalar_va_Maqsadlar-9C88FF?style=flat&logo=readthedocs&logoColor=white)](https://github.com/nargizaqodirova7277-cmyk/wiki-english-method/wiki/Platform-Rules)
 
-<br>
+<a href="https://github.com/nargizaqodirova7277-cmyk/wiki-english-method/wiki/Importance-of-IT-Skills-in-Software-Engineering"><img src="https://img.shields.io/badge/📚_Lesson_1-Importance_of_IT_Skills-74B9FF?labelColor=A3CBFF&style=flat&logo=gitbook&logoColor=white" height="45"></a>
+<br><br>
+
+<a href="https://github.com/nargizaqodirova7277-cmyk/wiki-english-method/wiki/How-to-Work"><img src="https://img.shields.io/badge/🛠_How_to_Work-Yo'riqnoma_va_Qadamlar-55EFC4?labelColor=B9F2E5&style=flat&logo=googletasks&logoColor=white" height="45"></a>
+<br><br>
+
+<a href="https://github.com/nargizaqodirova7277-cmyk/wiki-english-method/wiki/Platform-Rules"><img src="https://img.shields.io/badge/⚖️_Platform_Rules-Qoidalar_va_Maqsadlar-A29BFE?labelColor=CBB4FF&style=flat&logo=readme&logoColor=white" height="45"></a>
+
+<br><br>
 
 ---
 <sub>© 2026 Wiki-English-Method | FerPI</sub>

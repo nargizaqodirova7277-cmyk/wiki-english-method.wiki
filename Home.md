@@ -1,16 +1,27 @@
 <div align="center">
 
-# 🎧 Audio Glossary
-**Technical Vocabulary tinglash va talaffuz laboratoriyasi**
+# 🌐 Wiki-English-Method
+**Software Engineering talabalari uchun Viki-Laboratoriya**
 
 <br>
 
-<a href="#"><img src="https://img.shields.io/badge/-Audio_Module_1:_Listen_&_Repeat-FF7BAC?style=flat&logo=soundcloud&logoColor=white" height="40"></a>
-<br>
-<sub>1-darsga oid asosiy terminlarning to'g'ri talaffuzi va audio izohlari. <br><i>(Tinglash uchun tugmani bosing).</i></sub>
+### 🎛 ASOSIY MENYU
+
+<a href="https://github.com/nargizaqodirova7277-cmyk/wiki-english-method/wiki/How-to-Work"><img src="https://img.shields.io/badge/-🛠_How_to_Work:_Yo'riqnoma_va_Qadamlar-44BD32?style=flat&logo=checkmarx&logoColor=white" height="40"></a>
+<br><br>
+
+<a href="https://github.com/nargizaqodirova7277-cmyk/wiki-english-method/wiki/Platform-Rules"><img src="https://img.shields.io/badge/-⚖️_Platform_Rules:_Tizim_Qoidalari-FF7BAC?style=flat&logo=lock&logoColor=white" height="40"></a>
+<br><br>
+
+<a href="https://github.com/nargizaqodirova7277-cmyk/wiki-english-method/wiki/Learning-Focus"><img src="https://img.shields.io/badge/-🎯_Learning_Focus:_Maqsadlar-0ABDE3?style=flat&logo=codeforces&logoColor=white" height="40"></a>
+<br><br>
+
+<a href="https://github.com/nargizaqodirova7277-cmyk/wiki-english-method/wiki/Lessons"><img src="https://img.shields.io/badge/-📚_Lessons:_O'quv_Modullari-54A0FF?style=flat&logo=bookmeter&logoColor=white" height="40"></a>
+<br><br>
+
+<a href="https://github.com/nargizaqodirova7277-cmyk/wiki-english-method/wiki/Audio-Glossary"><img src="https://img.shields.io/badge/-🎧_Audio_Lug'at:_Tinglash_uchun_bosing-9C88FF?style=flat&logo=soundcloud&logoColor=white" height="40"></a>
 
 <br><br>
 ---
-<br>
-<a href="https://github.com/nargizaqodirova7277-cmyk/wiki-english-method/wiki"><img src="https://img.shields.io/badge/-🔙_Bosh_sahifaga_qaytish-A4B0BE?style=flat" height="32"></a>
+<sub>© 2026 Wiki-English-Method | FerPI</sub>
 </div>

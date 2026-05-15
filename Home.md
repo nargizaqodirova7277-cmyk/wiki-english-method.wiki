@@ -1,38 +1,39 @@
 <div align="center">
 
-[![Web App](https://img.shields.io/badge/📱_INTERAKTIV_ILOVANI_OCHISH-Audio_va_Mashqlar-blue?style=for-the-badge)](https://nargizaqodirova7277-cmyk.github.io/wiki-english-method/)
+# 🌐 Wiki-English-Method Platform
+**Software Engineering talabalari uchun Viki-Laboratoriya**
 
-<br>
-</div>
-<div align="center">
+![Focus](https://img.shields.io/badge/Target-Software_Engineering-blue?style=for-the-badge)
+![Methodology](https://img.shields.io/badge/Method-Collaborative_Wiki-green?style=for-the-badge)
 
-# 🌐 Wiki-English-Method
-**Wiki-Based English Learning for Software Engineering Students**
+*Bu platforma IT mavzulari orqali yozma va og'zaki ingliz tili ko'nikmalarini rivojlantirishga qaratilgan. Asosiy jarayon jamoaviy ishlash va real viki-tahrirlarga asoslanadi.*
 
-![Focus](https://img.shields.io/badge/Focus-Software%20Engineering-blue?style=flat-square)
-![Methodology](https://img.shields.io/badge/Method-Collaborative%20Wiki-green?style=flat-square)
-![Status](https://img.shields.io/badge/Status-Active-orange?style=flat-square)
+---
 
-*This wiki is designed to help students develop their writing and speaking skills in English through IT-related topics. The learning process is based on step-by-step tasks, collaboration, and real-world communication.*
+### 🎧 Vocabulary Audio (Talaffuz mashqi)
+*(Tinglash uchun tugmani bosing. Audio yangi oynada ochiladi)*
+
+[![Listen](https://img.shields.io/badge/▶_IT_Vocabulary_Tinglash-Technology,_Software,_Innovation-orange?style=for-the-badge)](https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3)
 
 ---
 </div>
 
-## 📚 Topics
-| Module | Topic | Action |
+## 📚 Modules (O'quv Modullari)
+
+| Module | Topic / Mavzu | Action / Amaliyot |
 | :---: | :--- | :---: |
-| **Lesson 1** | **Importance of IT Skills in Software Engineering** | [▶️ START LESSON](#) |
+| **Lesson 1** | **Importance of IT Skills in Software Engineering** | [🚀 DARSGA KIRISH](https://github.com/nargizaqodirova7277-cmyk/wiki-english-method/wiki/Importance-of-IT-Skills-in-Software-Engineering) |
 
 ---
 
-## 🛠 How to Work (Student Instructions)
+## 🛠 How to Work (Qanday ishlaymiz?)
 
 > [!IMPORTANT]
-> **Step 1:** Open the topic page and read the tasks step-by-step.
-> **Step 2:** Create your own wiki page using this exact format: `Name-IT-Skills`.
-> **Step 3:** Write your paragraph (80–120 words). You must use at least **4 IT-related vocabulary words**.
-> **Step 4:** Exchange your page link with a partner.
-> **Step 5:** Write feedback on your partner's separate page (e.g., `Feedback-Aziz`). Include one strength and one suggestion.
+> **Step 1:** Yuqoridagi "DARSGA KIRISH" tugmasini bosib, dars rejasi va topshiriqlar bilan tanishing.
+> **Step 2:** O'z sahifangizni aynan shu formatda yarating: `Name-IT-Skills`
+> **Step 3:** Mavzu yuzasidan o'z fikringizni (80–120 so'z) yozing. Kamida **4 ta IT atamasidan** foydalanishingiz shart.
+> **Step 4:** Sahifangiz havolasini sherigingiz bilan almashing.
+> **Step 5:** Sherigingizning matnini o'qib, `Feedback-Name` sahifasida unga izoh qoldiring (1 ta yutuq va 1 ta taklif).
 
 ---
 
@@ -44,5 +45,7 @@
 
 </div>
 
----
-> 💡 **Note:** This wiki is part of a collaborative and differentiated learning model designed for software engineering students.
+<br>
+<div align="center">
+  <sub>© 2026 Wiki-English-Method | Fergana Polytechnic Institute</sub>
+</div>

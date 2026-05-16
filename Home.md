@@ -20,6 +20,9 @@
 <br><br>
 
 <a href="https://github.com/nargizaqodirova7277-cmyk/wiki-english-method/wiki/Audio-Glossary"><img src="https://img.shields.io/badge/-🎧_Audio_Glossary:_Tinglash_va_talaffuz-9C88FF?style=flat&logo=soundcloud&logoColor=white" height="40"></a>
+<br><br>
+
+<a href="https://github.com/nargizaqodirova7277-cmyk/wiki-english-method/wiki/Assessment"><img src="https://img.shields.io/badge/-📊_Assessment:_Baholash_mezonlari-FF9F43?style=flat&logo=scrimba&logoColor=white" height="40"></a>
 
 <br><br>
 ---

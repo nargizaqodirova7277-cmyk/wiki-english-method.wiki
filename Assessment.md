@@ -79,6 +79,17 @@
 
 <br>
 
+<details align="left" style="background-color: #f1f8ff; padding: 15px; border-radius: 8px; border: 1px solid #54A0FF;">
+  <summary style="cursor: pointer; font-size: 16px; color: #000;"><b>▶️ Ideal viki-matn qanday bo'ladi? (Misolni ko'rish uchun bosing)</b></summary>
+  <br>
+  <p><i>Mavzu: The Role of Wiki in Software Engineering</i></p>
+  <p>Wiki-technology is an excellent <b>collaboration tool</b> for software developers. When creating a new project, team members can use a Wiki to write <b>documentation</b> and share their code. In our Smart-Wiki platform, we improve our English and learn how to use <b>version control</b>. Every edit is saved in the <b>commit history</b>, which helps to track changes easily. Overall, this method makes peer-review much more effective.</p>
+  <hr>
+  <p>💡 <b>Nima uchun bu 3 ballik matn?</b> Mantiq izchil, ingliz tili grammatikasi to'g'ri va 4 ta IT atamasi (<i>collaboration tool, documentation, version control, commit history</i>) mutlaqo o'z o'rnida ishlatilgan.</p>
+</details>
+
+<br>
+
 <a href="#"><img src="https://img.shields.io/badge/Max_Score-24_Points-FF9F43?style=for-the-badge&logo=scrimba&logoColor=white" height="38"></a>
 
 <br><br>

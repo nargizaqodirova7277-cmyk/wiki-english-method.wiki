@@ -23,6 +23,9 @@
 <br><br>
 
 <a href="https://github.com/nargizaqodirova7277-cmyk/wiki-english-method/wiki/Assessment"><img src="https://img.shields.io/badge/-📊_Assessment:_Baholash_mezonlari-FF9F43?style=flat&logo=scrimba&logoColor=white" height="40"></a>
+<br><br>
+
+<a href="https://github.com/nargizaqodirova7277-cmyk/wiki-english-method/wiki/AI-Scaffolding"><img src="https://img.shields.io/badge/-🤖_AI_Scaffolding:_Smart_Yordamchi-01A3A4?style=flat&logo=openai&logoColor=white" height="40"></a>
 
 <br><br>
 ---

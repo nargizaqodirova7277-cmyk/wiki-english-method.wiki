@@ -28,51 +28,51 @@
   <tbody>
     <tr>
       <td><b>Task Achievement</b><br><sub><i>(Vazifa ijrosi)</i></sub></td>
-      <td>🌸 Vazifa bajarilmagan yoki mavzu butunlay ochilmagan.</td>
-      <td>🌼 Mavzu qisman yoritilgan, g‘oyalar to‘liq asoslanmagan.</td>
-      <td>🍀 <b>Mavzu to‘liq, aniq va kreativ yoritilgan.</b></td>
+      <td>Vazifa bajarilmagan yoki mavzu butunlay ochilmagan.</td>
+      <td>Mavzu qisman yoritilgan, g‘oyalar to‘liq asoslanmagan.</td>
+      <td><b>Mavzu to‘liq, aniq va kreativ yoritilgan.</b></td>
     </tr>
     <tr>
       <td><b>Linguistic Quality</b><br><sub><i>(Til sifati)</i></sub></td>
-      <td>🌸 Ko‘p xatolar bor (yozmada imlo, og‘zakida talaffuz).</td>
-      <td>🌼 Xatolar bor, lekin umumiy ma’no tushunarli.</td>
-      <td>🍀 <b>Grammatik jihatdan to‘g‘ri, nutq ravon va aniq.</b></td>
+      <td>Ko‘p xatolar bor (yozmada imlo, og‘zakida talaffuz).</td>
+      <td>Xatolar bor, lekin umumiy ma’no tushunarli.</td>
+      <td><b>Grammatik jihatdan to‘g‘ri, nutq ravon va aniq.</b></td>
     </tr>
     <tr>
       <td><b>Vocabulary & IT Terms</b><br><sub><i>(Leksika va terminlar)</i></sub></td>
-      <td>🌸 So‘z boyligi cheklangan, sohaviy terminlar ishlatilmagan.</td>
-      <td>🌼 Asosiy IT-terminlar bor, lekin takrorlar ko‘p.</td>
-      <td>🍀 <b>Sohaga oid boy terminologiya va aniq leksika.</b></td>
+      <td>So‘z boyligi cheklangan, sohaviy terminlar ishlatilmagan.</td>
+      <td>Asosiy IT-terminlar bor, lekin takrorlar ko‘p.</td>
+      <td><b>Sohaga oid boy terminologiya va aniq leksika.</b></td>
     </tr>
     <tr>
       <td><b>Organization / Delivery</b><br><sub><i>(Tuzilishi va taqdimot)</i></sub></td>
-      <td>🌸 <b>Yozmada:</b> tartibsiz matn.<br><b>Og‘zakida:</b> duduqlanib gapirish.</td>
-      <td>🌼 <b>Yozmada:</b> oddiy tuzilish.<br><b>Og‘zakida:</b> o‘rtacha tezlikda so‘zlash.</td>
-      <td>🍀 <b>Yozmada: mukammal viki-tuzilish.<br>Og‘zakida: ishonchli va ravon taqdimot.</b></td>
+      <td><b>Yozmada:</b> tartibsiz matn.<br><b>Og‘zakida:</b> duduqlanib gapirish.</td>
+      <td><b>Yozmada:</b> oddiy tuzilish.<br><b>Og‘zakida:</b> o‘rtacha tezlikda so‘zlash.</td>
+      <td><b>Yozmada: mukammal viki-tuzilish.<br>Og‘zakida: ishonchli va ravon taqdimot.</b></td>
     </tr>
     <tr>
       <td><b>Technical Accuracy</b><br><sub><i>(Texnik aniqlik)</i></sub></td>
-      <td>🌸 IT-konseptlar noto‘g‘ri yoki noaniq tushuntirilgan.</td>
-      <td>🌼 Umumiy tushuncha bor, lekin chuqur tahlil qilinmagan.</td>
-      <td>🍀 <b>Texnik yechimlar va tushunchalar mutaxassis darajasida.</b></td>
+      <td>IT-konseptlar noto‘g‘ri yoki noaniq tushuntirilgan.</td>
+      <td>Umumiy tushuncha bor, lekin chuqur tahlil qilinmagan.</td>
+      <td><b>Texnik yechimlar va tushunchalar mutaxassis darajasida.</b></td>
     </tr>
     <tr>
       <td><b>Wiki-activity (History)</b><br><sub><i>(Viki-faollik tarixi)</i></sub></td>
-      <td>🌸 Faqat 1 ta tahrir bor (matn shunchaki nusxa olingan).</td>
-      <td>🌼 2-3 ta tahrir bor, matn ustida ishlash jarayoni seziladi.</td>
-      <td>🍀 <b>Ko‘p bosqichli tahrirlar va matnning muntazam boyitilishi.</b></td>
+      <td>Faqat 1 ta tahrir bor (matn shunchaki nusxa olingan).</td>
+      <td>2-3 ta tahrir bor, matn ustida ishlash jarayoni seziladi.</td>
+      <td><b>Ko‘p bosqichli tahrirlar va matnning muntazam boyitilishi.</b></td>
     </tr>
     <tr>
       <td><b>Peer-Review</b><br><sub><i>(O‘zaro taqriz)</i></sub></td>
-      <td>🌸 Taqriz yuzaki yoki faqat "yaxshi" bilan cheklangan.</td>
-      <td>🌼 Sherigining ishiga xolis va aniq tavsiyalar berilgan.</td>
-      <td>🍀 <b>Tanqidiy tahlil va professional yozma/og‘zaki tavsiyalar.</b></td>
+      <td>Taqriz yuzaki yoki faqat "yaxshi" bilan cheklangan.</td>
+      <td>Sherigining ishiga xolis va aniq tavsiyalar berilgan.</td>
+      <td><b>Tanqidiy tahlil va professional yozma/og‘zaki tavsiyalar.</b></td>
     </tr>
     <tr>
       <td><b>Originality</b><br><sub><i>(Mustaqillik / Plagiat)</i></sub></td>
-      <td>🌸 Matnning katta qismi ko‘chirilgan, manbalar berilmagan.</td>
-      <td>🌼 Ko‘chirma qismlar bor, manbalar qisman ko‘rsatilgan.</td>
-      <td>🍀 <b>Matn original, manbalardan to‘g‘ri foydalanilgan.</b></td>
+      <td>Matnning katta qismi ko‘chirilgan, manbalar berilmagan.</td>
+      <td>Ko‘chirma qismlar bor, manbalar qisman ko‘rsatilgan.</td>
+      <td><b>Matn original, manbalardan to‘g‘ri foydalanilgan.</b></td>
     </tr>
   </tbody>
 </table>

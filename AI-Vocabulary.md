@@ -7,7 +7,7 @@
 
 > ⚠️ **Metodik Qoida:** O'zbekcha fikringizni inglizchaga tarjima qilishda shunchaki so'zlarni lug'atdan qidirmang. AI yordamida o'sha so'zning aynan dasturiy ta'minot muhandisligi (Software Engineering) kontekstidagi professional variantlarini o'rganing.
 
-<br>
+<br><br>
 
 ### 🚀 TIZIMNI ISHGA TUSHIRISH
 <sub>Shablondan nusxa oling va tizimlardan biriga o'tib joylashtiring:</sub>
@@ -20,19 +20,30 @@
 </div>
 
 <br><br>
-
 ---
+<br>
 
 ### 📋 COPY-PASTE PROMPT SHABLONI (PROMPT TEMPLATE)
-Ushbu matndan nusxa oling, ichidagi `[ ... ]` qavslarga o'zingiz ishlatmoqchi bo'lgan o'zbekcha texnik so'z yoki gapni yozib AI ga yuboring:
+Ushbu matnni to'liqligicha nusxalab oling. ChatGPT yoki Gemini oynasiga tashlaganingizdan so'ng, eng oxiridagi qavs ichiga o'zbekcha so'z yoki fikringizni yozib yuboring:
 
-```text
-I am a software engineering student writing a technical document in English on GitHub Wiki. 
+<br>
 
-I want to express this specific idea professionally in an IT context: "[Bu yerga o'zbekcha so'z yoki o'ylagan gapizni yozing, masalan: dasturni ishga tushirish jarayoni]"
+*I am a software engineering student writing a technical document in English on GitHub Wiki.*
 
-Please provide:
-1. 3 professional English equivalents or phrases that tech developers naturally use for this context.
-2. An example sentence for each option to show how to use it in a software engineering discussion.
+*I want to express this specific idea professionally in an IT context:* **[ Bu yerga o'zbekcha fikringizni yozing ]**
 
-INSTRUCTION: Just provide the vocabulary options and explanations. Do not write an entire paragraph for me.
+*Please provide:*
+*1. 3 professional English equivalents or phrases that tech developers naturally use for this context.*
+*2. An example sentence for each option to show how to use it in a software engineering discussion.*
+
+*INSTRUCTION: Just provide the vocabulary options and explanations. Do not write an entire paragraph for me.*
+
+<br><br>
+---
+<br>
+
+<div align="center">
+<a href="https://github.com/nargizaqodirova7277-cmyk/wiki-english-method/wiki/AI-Scaffolding"><img src="https://img.shields.io/badge/-🔙_AI_Yordamchiga_qaytish-01A3A4?style=flat" height="32"></a>
+&nbsp;&nbsp;
+<a href="https://github.com/nargizaqodirova7277-cmyk/wiki-english-method/wiki"><img src="https://img.shields.io/badge/-🏠_Bosh_sahifa-A4B0BE?style=flat" height="32"></a>
+</div>

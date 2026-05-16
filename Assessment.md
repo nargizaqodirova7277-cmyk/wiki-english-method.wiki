@@ -13,15 +13,15 @@
       </th>
       <th width="26%" align="center">
         <img src="https://img.shields.io/badge/-1_ball_(Past)-FFB6C1?style=for-the-badge" width="100%"><br>
-        <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f914/512.gif" width="45">
+        <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f9d0/512.gif" width="45">
       </th>
       <th width="26%" align="center">
         <img src="https://img.shields.io/badge/-2_ball_(O'rta)-FFCE86?style=for-the-badge" width="100%"><br>
-        <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f60a/512.gif" width="45">
+        <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f60e/512.gif" width="45">
       </th>
       <th width="26%" align="center">
         <img src="https://img.shields.io/badge/-3_ball_(Yuqori)-7BE3BE?style=for-the-badge" width="100%"><br>
-        <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f680/512.gif" width="45">
+        <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f973/512.gif" width="45">
       </th>
     </tr>
   </thead>

@@ -1,40 +1,47 @@
 <div align="center">
 
 # ⚖️ Platform Rules
-**Wiki-muhitda jamoaviy ishlash qonun-qoidalari**
-
 <br>
+<b>Wiki-muhitda jamoaviy ishlash qonun-qoidalari</b>
 
-<img src="https://img.shields.io/badge/-Rule_1:_Your_Own_Workspace-EE5253?style=flat&logo=lock&logoColor=white" height="35">
-<br>
-<sub>Each student works strictly on their own page. Har bir talaba faqat o'z shaxsiy sahifasida ijod qiladi.</sub>
+<br><br><br>
 
+<img src="https://img.shields.io/badge/Rule_1:__Your_Own_Page-FF85A2?style=flat" height="45">
 <br><br>
+Each student works on their own page.<br>
+<sub style="color: #555;"><i>(Har bir talaba faqat o'z sahifasida ishlaydi).</i></sub>
 
-<img src="https://img.shields.io/badge/-Rule_2:_No_Unauthorized_Edits-FF1212?style=flat&logo=probot&logoColor=white" height="35">
-<br>
-<sub>Do not edit or delete other students’ pages. Boshqa talabalarning sahifasini o'zgartirish qat'iyan man etiladi!</sub>
+<br><br><br>
 
+<img src="https://img.shields.io/badge/%F0%9F%A4%96_Rule_2:__No_Changes-54A0FF?style=flat" height="45">
 <br><br>
+Do not edit other students’ pages.<br>
+<sub style="color: #555;"><i>(Boshqa talabalarning sahifasini o'zgartirish qat'iyan man etiladi).</i></sub>
 
-<img src="https://img.shields.io/badge/-Rule_3:_Respectful_Feedback-10AC84?style=flat&logo=handshake&logoColor=white" height="35">
-<br>
-<sub>Give constructive, useful, and respectful peer feedback to your partners.</sub>
+<br><br><br>
 
+<img src="https://img.shields.io/badge/Rule_3:__Good_Feedback-2ED573?style=flat&logo=hackerrank&logoColor=white" height="45">
 <br><br>
+Give respectful and useful feedback.<br>
+<sub style="color: #555;"><i>(Bir-biringizga foydali va hurmat bilan izoh yozing).</i></sub>
 
-<img src="https://img.shields.io/badge/-Rule_4:_Follow_Instructions-🎛️-9C88FF?style=flat" height="35">
-<br>
-<sub>Follow the task instructions step-by-step. Berilgan topshiriq yo'riqnomasiga aniq amal qiling.</sub>
+<br><br><br>
 
+<img src="https://img.shields.io/badge/%F0%9F%93%8B_Rule_4:__Follow_Instructions-9C88FF?style=flat" height="45">
 <br><br>
+Follow the task instructions.<br>
+<sub style="color: #555;"><i>(Vazifa shartlariga qadam-baqadam amal qiling).</i></sub>
 
-<img src="https://img.shields.io/badge/-Rule_5:_AI_as_Copilot_%F0%9F%A4%96-54A0FF?style=flat" height="35">
-<br>
-<sub>Use AI only for ideas, vocabulary, and grammar checks. Sun'iy intellektdan faqat g'oya olish, lug'at va xatolarni tekshirish uchun foydalaning.</sub>
+<br><br><br>
 
+<img src="https://img.shields.io/badge/%E2%9A%A1_Rule_5:__AI_as_Copilot-FFA502?style=flat" height="45">
 <br><br>
+Use AI only for ideas, vocabulary, and grammar checks.<br>
+<sub style="color: #555;"><i>(Sun'iy intellektdan faqat g'oya olish, lug'at va xatolarni tekshirish uchun foydalaning).</i></sub>
+
+<br><br><br>
 ---
 <br>
 <a href="https://github.com/nargizaqodirova7277-cmyk/wiki-english-method/wiki"><img src="https://img.shields.io/badge/-🔙_Bosh_sahifaga_qaytish-A4B0BE?style=flat" height="32"></a>
+
 </div>

@@ -19,7 +19,7 @@
 <a href="https://github.com/nargizaqodirova7277-cmyk/wiki-english-method/wiki/Lessons"><img src="https://img.shields.io/badge/-📚_Lessons:_O'quv_Modullari-54A0FF?style=flat&logo=bookmeter&logoColor=white" height="40"></a>
 <br><br>
 
-<a href="https://github.com/nargizaqodirova7277-cmyk/wiki-english-method/wiki/Audio-Glossary"><img src="https://img.shields.io/badge/-🎧_Audio_Lug'at:_Tinglash_uchun_bosing-9C88FF?style=flat&logo=soundcloud&logoColor=white" height="40"></a>
+<a href="https://github.com/nargizaqodirova7277-cmyk/wiki-english-method/wiki/Audio-Glossary"><img src="https://img.shields.io/badge/-🎧_Audio_Glossary:_Listen_&_Repeat-9C88FF?style=flat&logo=soundcloud&logoColor=white" height="40"></a>
 
 <br><br>
 ---

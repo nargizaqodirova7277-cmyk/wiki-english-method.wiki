@@ -23,6 +23,6 @@
 <hr>
 <br>
 
-<a href="HOME"><img src="https://img.shields.io/badge/-🔙_MASHG'ULOT_MENUSIGA_QAYTISH-747D8C?style=flat" width="300" height="46"></a>
+<a href="https://github.com/nargizaqodirova7277-cmyk/wiki-english-method/wiki/Importance-of-IT-Skills-in-Software-Engineering"><img src="https://img.shields.io/badge/-🔙_MASHG'ULOT_MENUSIGA_QAYTISH-747D8C?style=flat" width="300" height="46"></a>
 
 </div>

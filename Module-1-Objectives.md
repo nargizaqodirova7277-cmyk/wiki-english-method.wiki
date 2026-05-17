@@ -23,6 +23,6 @@
 <hr>
 <br>
 
-<a href="https://github.com/nargizaqodirova7277-cmyk/wiki-english-method/wiki/Module-1"><img src="https://img.shields.io/badge/-🔙_BACK_TO_MAIN_MENU-747D8C?style=flat" width="240" height="46"></a>
+<a href="javascript:history.back()"><img src="https://img.shields.io/badge/-🔙_BACK_TO_MAIN_MENU-747D8C?style=flat" width="240" height="46"></a>
 
 </div>

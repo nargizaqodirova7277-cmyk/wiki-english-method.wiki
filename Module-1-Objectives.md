@@ -23,6 +23,6 @@
 <hr>
 <br>
 
-<a href="Home"><img src="https://img.shields.io/badge/-🔙_BACK_TO_MAIN_MENU-747D8C?style=flat" width="240" height="46"></a>
+<a href="HOME"><img src="https://img.shields.io/badge/-🔙_MASHG'ULOT_MENUSIGA_QAYTISH-747D8C?style=flat" width="300" height="46"></a>
 
 </div>

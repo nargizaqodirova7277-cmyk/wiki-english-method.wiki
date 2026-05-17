@@ -23,4 +23,10 @@
   </tr>
 </table>
 
+<br><br>
+<hr>
+<br>
+
+<a href="https://github.com/nargizaqodirova7277-cmyk/wiki-english-method/wiki"><img src="https://img.shields.io/badge/-🏠_BACK_TO_MAIN_LOUNGE-4B6584?style=flat" width="320" height="48"></a>
+
 </div>

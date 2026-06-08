@@ -59,22 +59,3 @@ J. Working together with others
 <div align="center">
 <a href="https://github.com/nargizaqodirova7277-cmyk/wiki-english-method/wiki/Differentiated-Tasks-Hub"><img src="https://img.shields.io/badge/-⬅️_BACK_TO_LEVELS_MENU-1B1464?style=plastic&width=330" height="44"></a>
 </div>
-
-### ⚠️ IMPORTANT INSTRUCTION FOR STUDENTS:
-<b>DO NOT EDIT THIS PAGE!</b> (Ushbu sahifani tahrirlamang!)
-
-<b>To complete this task:</b>
-
-1. Click <b>"New Page"</b> in the right sidebar.
-2. Name the new page: <b>YourName-Level1</b> (e.g., Ali-Level1).
-3. Copy this table and paste it into your new page.
-4. Fill in the "Meaning" column on <b>your own page</b> and save it.
-
-</div>
-
-<br>
-<div align="center">
-
-<a href="https://github.com/nargizaqodirova7277-cmyk/wiki-english-method/wiki/Differentiated-Tasks-Hub"><img src="https://img.shields.io/badge/-⬅️_BACK_TO_LEVELS_MENU-1B1464?style=plastic&width=330" height="44"></a>
-
-</div>

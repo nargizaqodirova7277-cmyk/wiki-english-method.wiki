@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://img.shields.io/badge/-📱_MASHG'ULOT_MENUSI-1B1464?style=plastic&width=330" height="44">
+<img src="https://img.shields.io/badge/-📚_Vocabulary:_Lesson_1-1B1464?style=plastic&width=330" height="44">
 <br>
 <sub>Mavzu: Importance of IT Skills in Software Engineering</sub>
 <br>
@@ -22,11 +22,11 @@
   <!-- 2. Network -->
   <tr>
     <td align="center">
-      <img src="https://img.shields.io/badge/🌐_2._Network-00CH3F?style=plastic&width=220" height="42">
+      <img src="https://img.shields.io/badge/🌐_2._Network-00CC3F?style=plastic&width=220" height="42">
       <br>&nbsp;
     </td>
     <td align="center">
-      <a href="https://dictionary.cambridge.org/dictionary/english/network" target="_blank"><img src="https://img.shields.io/badge/🍭_Listen_Audio-00CH3F?style=plastic&width=160" height="42"></a>
+      <a href="https://dictionary.cambridge.org/dictionary/english/network" target="_blank"><img src="https://img.shields.io/badge/🍭_Listen_Audio-00CC3F?style=plastic&width=160" height="42"></a>
       <br>&nbsp;
     </td>
   </tr>
@@ -124,6 +124,6 @@
 <hr>
 <br>
 
-<a href="https://github.com/nargizaqodirova7277-cmyk/wiki-english-method/wiki/Lessons"><img src="https://img.shields.io/badge/-🍭_BACK_TO_MASHG'ULOT_MENUSI-1B1464?style=plastic&width=330" height="44"></a>
+<a href="https://github.com/nargizaqodirova7277-cmyk/wiki-english-method/wiki/Importance-of-IT-Skills-in-Software-Engineering"><img src="https://img.shields.io/badge/-🍭_BACK_TO_MASHG'ULOT_MENUSI-1B1464?style=plastic&width=330" height="44"></a>
 
 </div>

@@ -54,3 +54,8 @@ J. Working together with others
 4. Fill in the "Meaning" column on <b>your own page</b> and save it.
 
 </div>
+
+<br>
+<div align="center">
+<a href="https://github.com/nargizaqodirova7277-cmyk/wiki-english-method/wiki/Importance-of-IT-Skills-in-Software-Engineering"><img src="https://img.shields.io/badge/-⬅️_BACK_TO_DASHBOARD-1B1464?style=plastic&width=330" height="44"></a>
+</div>

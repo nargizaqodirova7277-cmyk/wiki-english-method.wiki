@@ -4,7 +4,7 @@
 <br>
 <sub>Mavzu: Importance of IT Skills in Software Engineering</sub>
 <br>
-<h3>✨ 🧩 Module 1: Sweet Vocabulary Lab 🧸</h3>
+<h3>✨ 🧩 Module 1: Vocabulary Lab 🧸</h3>
 <br>
 
 <table>
@@ -124,6 +124,6 @@
 <hr>
 <br>
 
-<a href="https://github.com/nargizaqodirova7277-cmyk/wiki-english-method/wiki/Importance-of-IT-Skills-in-Software-Engineering"><img src="https://img.shields.io/badge/-🍭_BACK_TO_MASHG'ULOT_MENUSI-1B1464?style=plastic&width=330" height="44"></a>
+<a href="https://github.com/nargizaqodirova7277-cmyk/wiki-english-method/wiki/Importance-of-IT-Skills-in-Software-Engineering"><img src="https://img.shields.io/badge/-📱_BACK_TO_MASHG'ULOT_MENUSI-1B1464?style=plastic&width=330" height="44"></a>
 
 </div>

@@ -11,8 +11,8 @@
 
 <br>
 
-**Final Paragraph:**
-*(Write your collaborative paragraph here. | Jamoaviy matningizni shu yerga yozing.)*
+> **✏️ CLICK THE "EDIT" BUTTON ABOVE TO START WRITING HERE:**
+> *(Matningizni yozishni boshlash uchun yuqoridagi "Edit" tugmasini bosing va shu yerga yozing.)*
 
 <br>
 
@@ -28,6 +28,8 @@
 
 <div align="center">
 
-<a href="https://github.com/nargizaqodirova7277-cmyk/wiki-english-method/wiki/Module-1-DiffLevels"><img src="https://img.shields.io/badge/-⬅️_BACK_TO_LEVELS_MENU-1B1464?style=for-the-badge&logo=github&logoColor=white" height="40"></a>
+<a href="https://github.com/nargizaqodirova7277-cmyk/wiki-english-method/wiki/Activities-Menu">
+  <img src="https://github.com/user-attachments/assets/7594916a-73c3-49d6-8438-66176378e91e" alt="BACK TO ACTIVITIES MENU" height="50">
+</a>
 
 </div>

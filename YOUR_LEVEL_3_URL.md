@@ -4,7 +4,7 @@
 
 </div>
 
-<!-- Rasmni jadvaldan tashqariga chiqardik va unga style="width: 100%;" berdik. max-width esa uning haddan tashqari cho'zilib ketishini oldini oladi (optimal o'lcham) -->
+<!-- Rasmni jadvaldan tashqariga chiqardik va unga style="width: 100%;" berdik. max-width esa uning haddan tashqari cho'zilib ketishini open oldini oladi (optimal o'lcham) -->
 <img src="https://github.com/user-attachments/assets/b3a5c02c-633e-4606-a76d-320d6995cdb8" alt="A Developer's Refreshing Workday" style="width: 100%; max-width: 1000px; display: block; margin: 0 auto;">
 
 <br><br>
@@ -30,6 +30,21 @@
 *First, I start my morning with a healthy breakfast while reviewing my **Schedule**. Then, I arrive at the office and open my laptop to address every assigned **Task**. Also, I make good **Progress** on my project. However, I often have to **Fix** complex bugs. Finally, through constant **Communication** with my **team**, I gain valuable professional **Experience**.*
 
 ---
+
+<!-- Uzunligi va kengligi mutlaqo bir xil bo'lgan Canva va ChatGPT tugmalari -->
+<div align="center">
+
+<a href="https://www.canva.com" target="_blank">
+  <img src="https://img.shields.io/badge/🎨_Canva-25408F?style=plastic" width="140" height="40">
+</a>
+&nbsp;&nbsp;&nbsp;&nbsp;
+<a href="https://chatgpt.com" target="_blank">
+  <img src="https://img.shields.io/badge/🤖_ChatGPT-10a37f?style=plastic" width="140" height="40">
+</a>
+
+</div>
+
+<br>
 
 ### ⚠️ IMPORTANT INSTRUCTION FOR STUDENTS:
 

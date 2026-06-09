@@ -19,7 +19,7 @@
   <tr>
     <td align="center"><a href="https://github.com/nargizaqodirova7277-cmyk/wiki-english-method/wiki/Module-1-WikiBreak"><img src="https://img.shields.io/badge/-☕_7._Wiki--Break-FF4757?style=flat&width=245" height="44"></a></td>
     <td align="center"><a href="https://github.com/nargizaqodirova7277-cmyk/wiki-english-method/wiki/Module-1-Homework"><img src="https://img.shields.io/badge/-🏠_8._Homework-2ED573?style=flat&width=245" height="44"></a></td>
-    <td align="center"><a href="https://github.com/nargizaqodirova7277-cmyk/wiki-english-method/wiki/Module-1-Assessment"><img src="https://img.shields.io/badge/-📊_9._Assessment-747D8C?style=flat&width=245" height="44"></a></td>
+    <td align="center"><a href="https://github.com/nargizaqodirova7277-cmyk/wiki-english-method/wiki/Module-1-Assessment"><img src="https://img.shields.io/badge/-🧠_9._Reflection-747D8C?style=flat&width=245" height="44"></a></td>
   </tr>
 </table>
 

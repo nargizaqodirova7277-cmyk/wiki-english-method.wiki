@@ -28,8 +28,6 @@
 
 <div align="center">
 
-<a href="https://github.com/nargizaqodirova7277-cmyk/wiki-english-method/wiki/Activities-Menu">
-  <img src="https://github.com/user-attachments/assets/7594916a-73c3-49d6-8438-66176378e91e" alt="BACK TO ACTIVITIES MENU" height="50">
-</a>
+<a href="https://github.com/nargizaqodirova7277-cmyk/wiki-english-method/wiki/Importance-of-IT-Skills-in-Software-Engineering"><img src="https://img.shields.io/badge/-📱_BACK_TO_MASHG'ULOT_MENUSI-1B1464?style=plastic&width=330" height="44"></a>
 
 </div>

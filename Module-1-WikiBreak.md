@@ -23,6 +23,6 @@
 > "I don't know."
 
 **The student sighed:**
-> "Oh no, nobody knows! What am I supposed to do now?!" 🎓
+> "Oh no, nobody knows! What am I supposed to do now?!" 🎓😂😂🤣🤣
 
 </div>

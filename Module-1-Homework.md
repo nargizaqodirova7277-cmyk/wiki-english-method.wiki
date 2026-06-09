@@ -1,36 +1,37 @@
+<div align="left">
+
 <div align="center">
 
-### 🧠 Group Brainstorming: IT Skills Importance
+### 🧠 Homework: Brainstorming IT Skill Importance
 
-*Guruh bo‘lib fikr almashing va o‘z g‘oyalaringizni quyidagi tugmalar orqali joylang:*
+</div>
+
+**Objective:** To analyze why IT skills are essential for a professional Software Engineer.
+
+**Task Instructions:**
+*Work in your designated groups:* (Guruhlarga ajralib ishlang:) Work as a group of 4 people. (4 kishilik guruh bo‘lib ishlang.)
+*Brainstorming:* (Fikr almashish:) Discuss the benefits of IT skills in Software Engineering, focusing on *Problem Solving* (Muammolarni hal qilish), *Project Management* (Loyiha boshqaruvi), *Documentation* (Hujjatlashtirish), and *Professional Adaptation* (Kasbiy moslashuv).
+*Wiki Contribution:* (Wiki hissasini qo‘shish:) One member from each group must create a new section on the class Wiki page titled "Group Brainstorming: [Group Name]". (Har bir guruhdan bitta a'zo sinf Wiki sahifasida "Group Brainstorming: [Group Name]" nomli yangi bo‘lim yaratishi kerak.)
+
+**Requirements:**
+*List at least 4 key advantages discussed by your group.* (Guruhda muhokama qilingan kamida 4 ta asosiy afzallikni ro‘yxatlang.)
+*Each advantage must be explained in 1–2 sentences in English.* (Har bir afzallik ingliz tilida 1–2 gap bilan tushuntirilishi kerak.)
+*Use at least one technical term per advantage.* (Har bir afzallik uchun kamida bitta texnik atamadan foydalaning.)
 
 <br>
 
-<!-- 4 ta Team tugmalari (Ixcham va yorqin) -->
-<a href="URL_TEAM_A">
-  <img src="https://img.shields.io/badge/TEAM_A-🚀-brightgreen?style=for-the-badge" height="45">
-</a>
-&nbsp;
-<a href="URL_TEAM_B">
-  <img src="https://img.shields.io/badge/TEAM_B-💡-yellow?style=for-the-badge" height="45">
-</a>
+<div align="center">
 
-<br>
+<table align="center">
+  <tr>
+    <td><a href="https://github.com/nargizaqodirova7277-cmyk/wiki-english-method/wiki/Group-1"><img src="https://img.shields.io/badge/-👥_TEAM_01-27ae60?style=plastic&logo=github&logoColor=white" height="40"></a></td>
+    <td><a href="https://github.com/nargizaqodirova7277-cmyk/wiki-english-method/wiki/Group-2"><img src="https://img.shields.io/badge/-👥_TEAM_02-2980b9?style=plastic&logo=github&logoColor=white" height="40"></a></td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/nargizaqodirova7277-cmyk/wiki-english-method/wiki/Group-3"><img src="https://img.shields.io/badge/-👥_TEAM_03-f39c12?style=plastic&logo=github&logoColor=white" height="40"></a></td>
+    <td><a href="https://github.com/nargizaqodirova7277-cmyk/wiki-english-method/wiki/Group-4"><img src="https://img.shields.io/badge/-👥_TEAM_04-c0392b?style=plastic&logo=github&logoColor=white" height="40"></a></td>
+  </tr>
+</table>
 
-<a href="URL_TEAM_C">
-  <img src="https://img.shields.io/badge/TEAM_C-🛠️-orange?style=for-the-badge" height="45">
-</a>
-&nbsp;
-<a href="URL_TEAM_D">
-  <img src="https://img.shields.io/badge/TEAM_D-💻-blue?style=for-the-badge" height="45">
-</a>
-
-<br><br>
-<hr>
-
-<!-- Mashg'ulotlar menyusiga qaytish -->
-<a href="https://github.com/nargizaqodirova7277-cmyk/wiki-english-method/wiki/Importance-of-IT-Skills-in-Software-Engineering">
-  <img src="https://img.shields.io/badge/-📱_BACK_TO_MASHG'ULOT_MENUSI-1B1464?style=plastic" height="40">
-</a>
-
+</div>
 </div>

@@ -1,6 +1,10 @@
+<div align="center">
+
 ### 🎯 Level 2: Tech-Context (Gap filling)
 
 *(Matnni o'qing va bo'sh joylarga mos so'zni qo'ying)*
+
+</div>
 
 | | |
 | :--- | :--- |

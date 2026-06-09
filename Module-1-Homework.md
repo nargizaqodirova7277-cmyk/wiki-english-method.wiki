@@ -33,5 +33,13 @@
   </tr>
 </table>
 
+<br><br>
+<hr>
+
+<!-- Mashg'ulotlar menyusiga qaytish -->
+<a href="https://github.com/nargizaqodirova7277-cmyk/wiki-english-method/wiki/Importance-of-IT-Skills-in-Software-Engineering">
+  <img src="https://img.shields.io/badge/-📱_BACK_TO_MAIN_MENU-1B1464?style=plastic" height="40">
+</a>
+
 </div>
 </div>

@@ -9,7 +9,7 @@
 <br>
 
 <!-- Kattalashtirilgan va rangi yorqin Kahoot tugmasi -->
-<a href="YOUR_KAHOOT_LINK_HERE">
+<a href="https://kahoot.it/challenge/08030961?challenge-id=39b22f03-c577-49c4-a154-69e99053f9dd_1781012080630">
   <img src="https://img.shields.io/badge/PLAY_QUIZ-Kahoot!-00CFFF?style=flat&logo=kahoot&logoColor=white" height="50">
 </a>
 

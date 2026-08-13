@@ -1,7 +1,7 @@
 <div align="center">
 
 # 📚 Educational Modules
-**Software Engineering yo'nalishi uchun maxsus Wiki-Darsliklar**
+**Software Engineering yo'nalishi uchun maxsus Wiki-Darslar**
 
 <br>
 

@@ -18,8 +18,7 @@
 
 <br>
 
-<img src="https://img.shields.io/badge/-Module_2:_Teamwork_in_IT_Projects-A4B0BE?style=flat&logo=lock&logoColor=white" height="38">
-<br><br>
+<a href="https://github.com/nargizaqodirova7277-cmyk/wiki-english-method/wiki/Module-2:-Teamwork"><img src="https://img.shields.io/badge/-Module_2:_Teamwork_in_IT_Projects-54A0FF?style=flat&logo=gitbook&logoColor=white" height="38"></a>
 
 <img src="https://img.shields.io/badge/-Module_3:_Artificial_Intelligence-A4B0BE?style=flat&logo=lock&logoColor=white" height="38">
 <br><br>

@@ -10,8 +10,6 @@
 <a href="https://github.com/nargizaqodirova7277-cmyk/wiki-english-method/wiki/Importance-of-IT-Skills-in-Software-Engineering"><img src="https://img.shields.io/badge/-Module_1:_Importance_of_IT_Skills-54A0FF?style=flat&logo=gitbook&logoColor=white" height="40"></a>
 
 <br><br>
-<hr>
-<br>
 
 ### 🔒 UPCOMING MODULES (NAVBATDAGI DARSLAR)
 *(Mazkur darslar o'qituvchi tomonidan ketma-ketlikda ochib boriladi)*

@@ -1,62 +1,100 @@
 <div align="center">
 
-### 🎯 Level 1: IT Vocabulary Match
-*(IT lug‘atini moslashtiring)*
+<h2>✨</h2>
 
-| No | Word (So'z) | Meaning (A-J) |
-|:---:|:---|:---:|
-| 1 | Technology | |
-| 2 | Digital skills | |
-| 3 | Communication | |
-| 4 | Problem-solving | |
-| 5 | Career | |
-| 6 | Software | |
-| 7 | Internet | |
-| 8 | Data | |
-| 9 | Innovation | |
-| 10 | Teamwork | |
+<img src="https://img.shields.io/badge/-BEGINNER:_CHOOSE_THE_BEST_ACTION-FF4FA3?style=plastic"
+     height="46">
+
+<br>
+<sub><b>Module 2: Teamwork in IT Projects</b></sub>
+
+<p>
+🍭 <b>Read each situation and choose the best action.</b>
+</p>
+
+<table>
+
+<tr>
+<td align="left" width="620">
+
+<h3>👨‍💻 1. The developer does not understand the task.</h3>
+
+A. Ignore the problem<br>
+B. Ask the team leader for clarification<br>
+C. Stop working
+
+</td>
+</tr>
+
+<tr>
+<td align="left">
+
+<h3>🔍 2. The tester finds a bug in the application.</h3>
+
+A. Tell the developer about the bug<br>
+B. Delete the project<br>
+C. Say nothing
+
+</td>
+</tr>
+
+<tr>
+<td align="left">
+
+<h3>👥 3. Two team members are doing the same task.</h3>
+
+A. Continue working separately<br>
+B. Check the roles with the team leader<br>
+C. Leave the team
+
+</td>
+</tr>
+
+</table>
 
 <br>
 
-<details>
-<summary><b>💡 Click here to see the Meanings (Ma'nolarni ko'rish)</b></summary>
+✨
+<img src="https://img.shields.io/badge/-COMPLETE_THE_SENTENCES-FF4FA3?style=plastic"
+     height="36">
+✨
+
+<p>
+<b>Use <i>should</i> to complete the sentences.</b>
+</p>
+
+<table>
+<tr>
+<td align="left" width="620">
+
+ 1. The developer should ______________________________.
+
+<br><br>
+
+ 2. The tester should _________________________________.
+
+<br><br>
+
+ 3. The team members should ___________________________.
+
+</td>
+</tr>
+</table>
+
 <br>
 
-A. The use of computers and modern tools <br>
-B. Skills needed to use digital devices <br>
-C. The process of sharing information <br>
-D. The ability to find solutions <br>
-E. A job or profession <br>
-F. Programs used on a computer <br>
-G. A global network connecting computers <br>
-H. Information stored or processed <br>
-I. New ideas or methods <br>
-J. Working together with others
+<img src="https://img.shields.io/badge/-GOOD_LUCK!-FF4FA3?style=plastic"
+     height="30">
 
-</details>
+<br><br>
 
-<br>
 <hr>
-<br>
-
-</div>
-
-### ⚠️ IMPORTANT INSTRUCTION FOR STUDENTS:
-<b>DO NOT EDIT THIS PAGE!</b>
-
-<b>To complete this task:</b>
-
-1. Click <b>"New Page"</b> in the right sidebar.
-2. Name the new page: <b>YourName-Level1</b>.
-3. Copy this table and paste it into your new page.
-4. Fill in the "Meaning" column on your own page and save it.
 
 <br>
-<hr>
-<br>
 
-<div align="center">
-
-<a href="https://github.com/nargizaqodirova7277-cmyk/wiki-english-method/wiki/Module-1-DiffLevels"><img src="https://img.shields.io/badge/-⬅️_BACK_TO_LEVELS_MENU-1B1464?style=for-the-badge&logo=github&logoColor=white" height="40"></a>
+<a href="https://github.com/nargizaqodirova7277-cmyk/wiki-english-method/wiki/Module-2:-Teamwork">
+<img src="https://img.shields.io/badge/-BACK_TO_MASHG'ULOT_MENUSI-1B1464?style=plastic"
+     height="42">
+</a>
 
 </div>

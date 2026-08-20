@@ -13,7 +13,7 @@ Bu modulda jamoa a’zolarining vazifalarini tasvirlash, hamkorlik muammolarini 
 ## Modul tarkibi
 
 1. [Learning objectives](Module-2-Objectives)
-2. [Warm-up](Module-2-Warm‐up)
+2. [Warm-up](Module-2-Warm-up)
 3. [Technical vocabulary](Module-2-Vocabulary)
 4. [Concept map](Module-2-ConceptMap)
 5. [Beginner topshiriq](Module-2-Beginner-Task)

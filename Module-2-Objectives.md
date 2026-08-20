@@ -14,4 +14,4 @@ Yakuniy ishda rol, mas’uliyat, muloqot va muddat haqida aniq ma’lumot bo‘l
 
 ---
 
-[← Modul menyusi](Module-2-Teamwork) · [Warm-up →](Module-2-Warm‐up)
+[← Modul menyusi](Module-2-Teamwork) · [Warm-up →](Module-2-Warm-up)

@@ -1,47 +1,30 @@
-<div align="center">
+# Platforma qoidalari
 
-# ⚖️ Platform Rules
-<br>
-<b>Wiki-muhitda jamoaviy ishlash qonun-qoidalari</b>
+Ushbu qoidalar barcha talabalar uchun bir xil amal qiladi.
 
-<br><br>
+## Hamkorlik
 
-<img src="https://img.shields.io/badge/Rule_1:_Your_Own_Page-FF85A2?style=flat" height="45">
-<br><br>
-Each student works on their own page.<br>
-<sub style="color: #555;"><i>(Har bir talaba faqat o'z sahifasida ishlaydi).</i></sub>
+1. Har bir talaba faqat o‘z sahifasida yozadi.
+2. Boshqa talabaning matni ruxsatsiz o‘zgartirilmaydi.
+3. Fikr shaxsga emas, bajarilgan ishga qaratiladi.
+4. Feedback hurmatli, aniq va foydali bo‘lishi kerak.
 
-<br><br>
+## Akademik halollik
 
-<img src="https://img.shields.io/badge/%F0%9F%A4%96_Rule_2:_No_Changes-54A0FF?style=flat" height="45">
-<br><br>
-Do not edit other students’ pages.<br>
-<sub style="color: #555;"><i>(Boshqa talabalarning sahifasini o'zgartirish qat'iyan man etiladi).</i></sub>
+- Ko‘chirilgan matn topshirilmaydi.
+- Foydalanilgan manba ko‘rsatiladi.
+- AI butun vazifani yozib bermasligi kerak.
+- AI’dan foydalanilgan bo‘lsa, bu qisqa izohda ochiq yoziladi.
 
-<br><br>
+## Texnik talablar
 
-<img src="https://img.shields.io/badge/Rule_3:_Good_Feedback-2ED573?style=flat&logo=hackerrank&logoColor=white" height="45">
-<br><br>
-Give respectful and useful feedback.<br>
-<sub style="color: #555;"><i>(Bir-biringizga foydali va hurmat bilan izoh yozing).</i></sub>
+- Sahifa nomlash standartiga amal qiling.
+- Vazifani belgilangan muddatda bajaring.
+- Matnda modul talab qilgan terminlar ishlatilishi kerak.
+- Yakuniy o‘zgarishlarni saqlaganingizni tekshiring.
 
-<br><br>
+> Qoidabuzarlik baholash natijasiga ta’sir qilishi mumkin.
 
-<img src="https://img.shields.io/badge/%F0%9F%93%8B_Rule_4:_Follow_Instructions-9C88FF?style=flat" height="45">
-<br><br>
-Follow the task instructions.<br>
-<sub style="color: #555;"><i>(Vazifa shartlariga qadam-baqadam amal qiling).</i></sub>
-
-<br><br>
-
-<img src="https://img.shields.io/badge/%E2%9A%A1_Rule_5:_AI_as_Copilot-FFA502?style=flat" height="45">
-<br><br>
-Use AI only for ideas, vocabulary, and grammar checks.<br>
-<sub style="color: #555;"><i>(Sun'iy intellektdan faqat g'oya olish, lug'at va xatolarni tekshirish uchun foydalaning).</i></sub>
-
-<br><br>
 ---
-<br>
-<a href="https://github.com/nargizaqodirova7277-cmyk/wiki-english-method/wiki"><img src="https://img.shields.io/badge/-🔙_Bosh_sahifaga_qaytish-A4B0BE?style=flat" height="32"></a>
 
-</div>
+[← Bosh sahifa](Home) · [Ishlash tartibi](How-to-Work) · [Baholash →](Assessment)

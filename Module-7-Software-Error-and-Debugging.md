@@ -1,32 +1,18 @@
-<div align="center">
+# 07-modul — Software Errors and Debugging
 
-<img src="https://img.shields.io/badge/-📱_MASHG'ULOT_MENUSI-3867D6?style=flat&width=330" height="44">
-<br>
-<sub>Dars bo'limlariga o'tish uchun tugmalardan foydalaning:</sub>
-<br><br>
+### Muammoni topish, tushuntirish va yechim taklif qilish
 
-<table>
-  <tr>
-    <td align="center"><a href="https://github.com/nargizaqodirova7277-cmyk/wiki-english-method/wiki/Module-1-Objectives"><img src="https://img.shields.io/badge/-🎯_1._Objectives-FF7BAC?style=flat&width=245" height="44"></a></td>
-    <td align="center"><a href="https://github.com/nargizaqodirova7277-cmyk/wiki-english-method/wiki/Module-1-Warmup"><img src="https://img.shields.io/badge/-💬_2._Warm--up-0ABDE3?style=flat&width=245" height="44"></a></td>
-    <td align="center"><a href="https://github.com/nargizaqodirova7277-cmyk/wiki-english-method/wiki/Module-1-Vocabulary"><img src="https://img.shields.io/badge/-🧩_3._Vocabulary-44BD32?style=flat&width=245" height="44"></a></td>
-  </tr>
-  <tr>
-    <td align="center"><a href="https://github.com/nargizaqodirova7277-cmyk/wiki-english-method/wiki/Module-1-ConceptMap"><img src="https://img.shields.io/badge/-🗺️_4._Concept_Map-FFA502?style=flat&width=245" height="44"></a></td>
-    <td align="center"><a href="https://github.com/nargizaqodirova7277-cmyk/wiki-english-method/wiki/Module-1-DiffLevels"><img src="https://img.shields.io/badge/-5._Differentiated_Tasks-54A0FF?style=flat&width=245" height="44"></a></td>
-    <td align="center"><a href="https://github.com/nargizaqodirova7277-cmyk/wiki-english-method/wiki/Module-1-WikiWriting"><img src="https://img.shields.io/badge/-📝_6._Wiki_Writing-9C88FF?style=flat&width=245" height="44"></a></td>
-  </tr>
-  <tr>
-    <td align="center"><a href="https://github.com/nargizaqodirova7277-cmyk/wiki-english-method/wiki/Module-1-WikiBreak"><img src="https://img.shields.io/badge/-☕_7._Wiki--Break-FF4757?style=flat&width=245" height="44"></a></td>
-    <td align="center"><a href="https://github.com/nargizaqodirova7277-cmyk/wiki-english-method/wiki/Module-1-Homework"><img src="https://img.shields.io/badge/-🏠_8._Homework-2ED573?style=flat&width=245" height="44"></a></td>
-    <td align="center"><a href="https://github.com/nargizaqodirova7277-cmyk/wiki-english-method/wiki/Module-1-Assessment"><img src="https://img.shields.io/badge/-🧠_9._Reflection-747D8C?style=flat&width=245" height="44"></a></td>
-  </tr>
-</table>
+Ushbu modul dasturiy xatoni aniq tasvirlash, uning sababini muhokama qilish va tekshirish jarayonini ingliz tilida yozishni o‘rgatadi.
 
-<br><br>
-<hr>
-<br>
+## Modul yakunida
 
-<a href="https://github.com/nargizaqodirova7277-cmyk/wiki-english-method/wiki"><img src="https://img.shields.io/badge/-🏠_BACK_TO_MAIN_LOUNGE-4B6584?style=flat&width=330" height="44"></a>
+- bug, error va defect tushunchalarini farqlaysiz;
+- xatoni qayta hosil qilish qadamlarini yozasiz;
+- ehtimoliy sababni tushuntirasiz;
+- aniq bug report tayyorlaysiz.
 
-</div>
+> **Yakuniy vazifa:** Muammo, qadamlar, kutilgan va amaldagi natija ko‘rsatilgan bug report yozing.
+
+---
+
+[← 6-modul](Module-6-Mobile-Software-Development) · [Barcha modullar](Lessons) · [8-modul →](Module-8-Software-Security)

@@ -1,32 +1,18 @@
-<div align="center">
+# 10-modul — Careers in Software Engineering
 
-<img src="https://img.shields.io/badge/-📱_MASHG'ULOT_MENUSI-3867D6?style=flat&width=330" height="44">
-<br>
-<sub>Dars bo'limlariga o'tish uchun tugmalardan foydalaning:</sub>
-<br><br>
+### Kasbiy rol, ko‘nikma va rivojlanish rejasi
 
-<table>
-  <tr>
-    <td align="center"><a href="https://github.com/nargizaqodirova7277-cmyk/wiki-english-method/wiki/Module-1-Objectives"><img src="https://img.shields.io/badge/-🎯_1._Objectives-FF7BAC?style=flat&width=245" height="44"></a></td>
-    <td align="center"><a href="https://github.com/nargizaqodirova7277-cmyk/wiki-english-method/wiki/Module-1-Warmup"><img src="https://img.shields.io/badge/-💬_2._Warm--up-0ABDE3?style=flat&width=245" height="44"></a></td>
-    <td align="center"><a href="https://github.com/nargizaqodirova7277-cmyk/wiki-english-method/wiki/Module-1-Vocabulary"><img src="https://img.shields.io/badge/-🧩_3._Vocabulary-44BD32?style=flat&width=245" height="44"></a></td>
-  </tr>
-  <tr>
-    <td align="center"><a href="https://github.com/nargizaqodirova7277-cmyk/wiki-english-method/wiki/Module-1-ConceptMap"><img src="https://img.shields.io/badge/-🗺️_4._Concept_Map-FFA502?style=flat&width=245" height="44"></a></td>
-    <td align="center"><a href="https://github.com/nargizaqodirova7277-cmyk/wiki-english-method/wiki/Module-1-DiffLevels"><img src="https://img.shields.io/badge/-5._Differentiated_Tasks-54A0FF?style=flat&width=245" height="44"></a></td>
-    <td align="center"><a href="https://github.com/nargizaqodirova7277-cmyk/wiki-english-method/wiki/Module-1-WikiWriting"><img src="https://img.shields.io/badge/-📝_6._Wiki_Writing-9C88FF?style=flat&width=245" height="44"></a></td>
-  </tr>
-  <tr>
-    <td align="center"><a href="https://github.com/nargizaqodirova7277-cmyk/wiki-english-method/wiki/Module-1-WikiBreak"><img src="https://img.shields.io/badge/-☕_7._Wiki--Break-FF4757?style=flat&width=245" height="44"></a></td>
-    <td align="center"><a href="https://github.com/nargizaqodirova7277-cmyk/wiki-english-method/wiki/Module-1-Homework"><img src="https://img.shields.io/badge/-🏠_8._Homework-2ED573?style=flat&width=245" height="44"></a></td>
-    <td align="center"><a href="https://github.com/nargizaqodirova7277-cmyk/wiki-english-method/wiki/Module-1-Assessment"><img src="https://img.shields.io/badge/-🧠_9._Reflection-747D8C?style=flat&width=245" height="44"></a></td>
-  </tr>
-</table>
+Ushbu modul Software Engineering sohasidagi kasblarni o‘rganish va shaxsiy kasbiy maqsadni ingliz tilida bayon qilishga yordam beradi.
 
-<br><br>
-<hr>
-<br>
+## Modul yakunida
 
-<a href="https://github.com/nargizaqodirova7277-cmyk/wiki-english-method/wiki"><img src="https://img.shields.io/badge/-🏠_BACK_TO_MAIN_LOUNGE-4B6584?style=flat&width=330" height="44"></a>
+- asosiy kasbiy rollarni tavsiflaysiz;
+- zarur hard va soft skill’larni ajratasiz;
+- vakansiya talablarini tahlil qilasiz;
+- shaxsiy rivojlanish rejasini yozasiz.
 
-</div>
+> **Yakuniy vazifa:** Tanlagan IT kasbingiz va unga tayyorlanish rejangiz haqida yozing.
+
+---
+
+[← 9-modul](Module-9-Project-Management-Tools) · [Barcha modullar](Lessons) · [11-modul →](Module-11-Ethics-for-Developers)

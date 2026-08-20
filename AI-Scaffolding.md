@@ -1,27 +1,27 @@
-<div align="center">
+# O‘quvchi yordami
 
-# 🤖 AI Scaffolding: Smart Yordamchi
-**Sun'iy intellektdan unumli va qonuniy foydalanish bo'yicha yo'riqnoma**
+Raqamli yordam vositalari fikrni shakllantirish va matnni tekshirish uchun ishlatiladi. Yakuniy matn talabaning o‘ziga tegishli bo‘lishi kerak.
 
-<br>
+## Ruxsat etiladi
 
-> 💡 **Eslatma:** Platformamizning 5-qoidasiga ko'ra, AI sizning o'rningizga matn yozishi mumkin emas. Ammo u sizga matnni mustaqil yozishda eng yaqin yordamchi (Copilot) bo'la oladi. Quyidagi yordamchi bo'limlardan birini tanlang:
+- [G‘oya va reja tuzish](AI-Brainstorming)
+- [Texnik terminni tushunish](AI-Vocabulary)
+- [Grammatika va aniqlikni tekshirish](AI-Grammar)
+- O‘z matniga feedback so‘rash
 
-<br><br>
+## Ruxsat etilmaydi
 
-### 🛠️ SMART ASSISTANT TOOLKIT
+- butun vazifani yozdirib, o‘z ishi sifatida topshirish;
+- tekshirilmagan javobni nusxalash;
+- soxta manba yoki ma’lumotdan foydalanish;
+- boshqa talabaning matnini qayta yozdirish.
 
-<a href="https://github.com/nargizaqodirova7277-cmyk/wiki-english-method/wiki/AI-Brainstorming"><img src="https://img.shields.io/badge/-💡_Brainstorming:_G'oya_va_Reja_olish-FF7BAC?style=flat" height="40"></a>
-<br><br>
+## Foydalanish izohi
 
-<a href="https://github.com/nargizaqodirova7277-cmyk/wiki-english-method/wiki/AI-Vocabulary"><img src="https://img.shields.io/badge/-🔍_Vocabulary:_Texnik_lug'at_va_terminlar-0ABDE3?style=flat" height="40"></a>
-<br><br>
+Yakuniy ish oxirida qisqa yozing:
 
-<a href="https://github.com/nargizaqodirova7277-cmyk/wiki-english-method/wiki/AI-Grammar"><img src="https://img.shields.io/badge/-🛠️_Grammar_Check:_Xatolarni_tekshirish-44BD32?style=flat" height="40"></a>
+**Yordamdan foydalanish:** Men reja tuzish va grammatik xatolarni tekshirish uchun raqamli yordam vositasidan foydalandim. Yakuniy matnni o‘zim yozdim.
 
-<br><br><br>
 ---
-<br>
 
-<a href="https://github.com/nargizaqodirova7277-cmyk/wiki-english-method/wiki"><img src="https://img.shields.io/badge/-🔙_Bosh_sahifaga_qaytish-A4B0BE?style=flat" height="32"></a>
-</div>
+[← Bosh sahifa](Home) · [Platforma qoidalari](Platform-Rules)

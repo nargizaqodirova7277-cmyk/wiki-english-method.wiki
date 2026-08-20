@@ -1,40 +1,37 @@
-<div align="center">
+# Qanday ishlaymiz?
 
-# 🛠 How to Work
-**Wiki-Laboratoriyada ishlashning 5 ta oltin qadami**
+Wiki-English Method’da har bir dars beshta aniq qadam orqali bajariladi.
 
-<br>
+## 1. Modulni tanlang
 
-<a href="#"><img src="https://img.shields.io/badge/-Step_1:_Select_Module-54A0FF?style=flat&logo=bookmeter&logoColor=white" height="40"></a>
-<br>
-<sub>Asosiy menyudan bugungi darsni (Modulni) tanlang va o'quv materiallari bilan tanishing.</sub>
+[Barcha modullar](Lessons) sahifasidan bugungi mavzuni oching. Avval maqsad va topshiriq natijasini o‘qing.
 
-<br><br>
+## 2. Terminlarni o‘rganing
 
-<a href="#"><img src="https://img.shields.io/badge/-Step_2:_Listen_Audio-9C88FF?style=flat&logo=soundcloud&logoColor=white" height="40"></a>
-<br>
-<sub><b>Muhim:</b> Matn yozishdan oldin <code>Audio Glossary</code> bo'limiga kiring. <br>Bugungi darsning tayanch so'zlarini (Concept Map) diqqat bilan tinglang va talaffuzini mashq qiling.</sub>
+Vocabulary va audio bo‘limidagi so‘zlarni tinglang, ma’nosi hamda misol gaplarini ko‘rib chiqing.
 
-<br><br>
+## 3. Darajangizni tanlang
 
-<a href="#"><img src="https://img.shields.io/badge/-Step_3:_Create_Your_Page-FF7BAC?style=flat&logo=gitbook&logoColor=white" height="40"></a>
-<br>
-<sub>Vazifani bajarish uchun o'z shaxsiy sahifangizni oching. <br><b>Format:</b> <code>Name-IT-Skills</code> <i>(Masalan: Aziz-IT-Skills)</i>.</sub>
+Beginner, Intermediate yoki Advanced topshiriqni tayyorgarligingizga qarab tanlang.
 
-<br><br>
+## 4. Wiki sahifangizni yarating
 
-<a href="#"><img src="https://img.shields.io/badge/-Step_4:_Write_&_Share-44BD32?style=flat&logo=googletasks&logoColor=white" height="40"></a>
-<br>
-<sub>Mavzu yuzasidan 80–120 so'zdan iborat tahliliy matn yozing. <br>Darsdagi <b>kamida 4 ta IT atamasini</b> ishlatish shart! <br>Tayyor bo'lgach, sahifangiz havolasini (linkini) guruhdagi sherigingiz bilan almashing.</sub>
+Sahifa nomi uchun yagona formatdan foydalaning:
 
-<br><br>
+**Ism-Modul-raqami** — masalan, **Aziz-Module-1**.
 
-<a href="#"><img src="https://img.shields.io/badge/-Step_5:_Peer_Feedback-FF9F43?style=flat&logo=checkmarx&logoColor=white" height="40"></a>
-<br>
-<sub>Sherigingizning matnini o'qib, <code>Feedback-Name</code> nomli yangi sahifa oching. <br>Unga uning yozgan matni bo'yicha <b>1 ta yutuq</b> va <b>1 ta taklifingizni</b> yozib qoldiring.</sub>
+Matnni o‘z sahifangizda yozing. Boshqa talabaning matnini tahrirlamang.
 
-<br><br>
+## 5. Peer-review bering
+
+Sherigingiz ishini o‘qing va quyidagi formatda fikr bildiring:
+
+- bitta kuchli tomon;
+- bitta aniq taklif;
+- to‘g‘ri ishlatilgan bitta texnik termin.
+
+> Yakuniy ishni yuborishdan oldin [baholash mezonlari](Assessment) bilan tekshiring.
+
 ---
-<br>
-<a href="https://github.com/nargizaqodirova7277-cmyk/wiki-english-method/wiki"><img src="https://img.shields.io/badge/-🔙_Bosh_sahifaga_qaytish-A4B0BE?style=flat" height="32"></a>
-</div>
+
+[← Bosh sahifa](Home) · [1-modulni boshlash →](Importance-of-IT-Skills-in-Software-Engineering)

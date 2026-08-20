@@ -1,35 +1,31 @@
-<div align="center">
+# 01-modul — Darajali topshiriqlar
 
-<img src="https://img.shields.io/badge/-📊_Differentiated_Tasks_Hub-1B1464?style=plastic&width=330" height="44">
+O‘zingizga mos vazifani tanlang. Yuqori darajani tanlash majburiy emas.
 
-<p style="font-size: 0.9em;">
-<b>Dear students!</b> (Qadrli talabalar!) Choose the level matching your English skills. (Ingliz tili darajangizga mosini tanlang.)
-</p>
+## Beginner — A1–A2
 
-<br>
+50–80 so‘z yozing. Quyidagi gap qoliplaridan foydalanishingiz mumkin:
 
-<table align="center">
-  <tr>
-    <td align="center">
-      <a href="YOUR_LEVEL_1_URL"><img src="https://img.shields.io/badge/Level_1:_Beginner-DC3545?style=plastic&width=200" height="40"></a>
-      <br><sub>(Boshlang'ich daraja)</sub>
-    </td>
-  </tr>
-  <tr>
-    <td align="center">
-      <a href="YOUR_LEVEL_2_URL"><img src="https://img.shields.io/badge/Level_2:_Intermediate-FFC107?style=plastic&width=200" height="40"></a>
-      <br><sub>(O'rta daraja)</sub>
-    </td>
-  </tr>
-  <tr>
-    <td align="center">
-      <a href="YOUR_LEVEL_3_URL"><img src="https://img.shields.io/badge/Level_3:_Advanced-28A745?style=plastic&width=200" height="40"></a>
-      <br><sub>(Ilg'or daraja)</sub>
-    </td>
-  </tr>
-</table>
+- An important IT skill is ...
+- This skill helps developers ...
+- For example, ...
+- I want to improve ...
 
-<br><br><br>
-<a href="https://github.com/nargizaqodirova7277-cmyk/wiki-english-method/wiki/Importance-of-IT-Skills-in-Software-Engineering"><img src="https://img.shields.io/badge/-📱_BACK_TO_MASHG'ULOT_MENUSI-1B1464?style=plastic&width=330" height="44"></a>
+## Intermediate — B1
 
-</div>
+80–120 so‘z yozing. Ikki IT ko‘nikmasini tushuntiring va ularning kasbiy faoliyatdagi ahamiyatiga misol bering.
+
+## Advanced — B2
+
+150–200 so‘z yozing. Texnik va kommunikativ ko‘nikmalarni taqqoslang hamda zamonaviy muhandis uchun qaysi kombinatsiya muhimligini dalillang.
+
+## Barcha darajalar uchun
+
+- kamida 4 ta texnik termin;
+- aniq asosiy fikr;
+- kamida bitta misol;
+- mantiqiy yakun.
+
+---
+
+[← Lug‘at](Module-1-Vocabulary) · [Wiki writing →](Module-1-WikiWriting)

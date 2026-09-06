@@ -67,15 +67,15 @@ C. Leave the team
 <tr>
 <td align="left" width="620">
 
- 1. The developer should ______________________________.
+ 1. The developer ______________________________.
 
 <br><br>
 
- 2. The tester should _________________________________.
+ 2. The tester _________________________________.
 
 <br><br>
 
- 3. The team members should ___________________________.
+ 3. The team members ___________________________.
 
 </td>
 </tr>

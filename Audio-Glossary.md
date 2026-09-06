@@ -1,23 +1,35 @@
-# Audio va lug‘at
+<div align="center">
 
-Bu bo‘lim texnik terminlarni tinglash, talaffuzni mashq qilish va ularni gapda ishlatish uchun mo‘ljallangan.
+# 🎧 Audio Glossary & Concept Maps
+**O'quv modullari bo'yicha tayanch tushunchalar va talaffuz laboratoriyasi**
 
-## Ishlash tartibi
+<br>
 
-1. So‘zni ovoz chiqarib o‘qing.
-2. Lug‘atdagi talaffuz namunasini tinglang.
-3. So‘zni uch marta takrorlang.
-4. Misol gap tuzing.
-5. So‘zni modul vazifasida ishlating.
+### 🔓 CURRENT AUDIO MODULE (FAOL DARSLIK)
+<sub>Mavzu doirasidagi tayanch so'zlarning talaffuzini o'rganish uchun modulni tanlang:</sub>
 
-## Faol audio material
+<br>
 
-- [1-modul: IT Skills concept map](Audio-Module-1)
-- [1-modul lug‘ati](Module-1-Vocabulary)
-- [2-modul lug‘ati](Module-2-Vocabulary)
+<a href="https://github.com/nargizaqodirova7277-cmyk/wiki-english-method/wiki/Audio-Module-1"><img src="https://img.shields.io/badge/-Module_1:_IT_Skills_Concept_Map-9C88FF?style=flat&logo=soundcloud&logoColor=white" height="40"></a>
 
-> Tashqi lug‘at sahifasi ochilmasa, terminni yozib oling va o‘qituvchidan talaffuz namunasini so‘rang.
+<br><br>
+<hr>
+<br>
 
+### 🔒 UPCOMING AUDIO MODULES (NAVBATDAGI DARSLAR)
+
+<br>
+
+<img src="https://img.shields.io/badge/-Module_2:_Teamwork_in_IT_Projects-A4B0BE?style=flat&logo=lock&logoColor=white" height="40">
+<br><br>
+
+<img src="https://img.shields.io/badge/-Module_3:_Artificial_Intelligence-A4B0BE?style=flat&logo=lock&logoColor=white" height="40">
+<br><br>
+
+<img src="https://img.shields.io/badge/-Module_4:_Software_in_Education-A4B0BE?style=flat&logo=lock&logoColor=white" height="40">
+
+<br><br>
 ---
-
-[← Bosh sahifa](Home) · [Barcha modullar](Lessons)
+<br>
+<a href="https://github.com/nargizaqodirova7277-cmyk/wiki-english-method/wiki"><img src="https://img.shields.io/badge/-Back_to_Home-A4B0BE?style=flat" height="32"></a>
+</div>

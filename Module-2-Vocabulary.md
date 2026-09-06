@@ -21,4 +21,4 @@ Besh termin tanlab, o‘z IT jamoangiz haqida beshta gap tuzing.
 
 ---
 
-[← Warm-up](Module-2-Warm-up) · [Concept map →](Module-2-ConceptMap)
+[← Warm-up](Module-2-Warm‐up) · [Concept map →](Module-2-ConceptMap)

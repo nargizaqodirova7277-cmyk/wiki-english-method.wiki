@@ -1,168 +1,69 @@
 <div align="center">
 
-<h2>💚✨</h2>
+### 🧩 Conceptual Mapping: My Day as a Software Engineer
 
-<img src="https://img.shields.io/badge/-ADVANCED:_WHICH_TEAM_IS_BETTER-00C897?style=plastic"
-     height="46">
+</div>
 
-<br>
-<sub><b>Module 2: Teamwork in IT Projects</b></sub>
-
-<p>
-👀 <b>Read about Team A and Team B. Compare them and choose the better team.</b>
-</p>
-
-
-<!-- ================= TEAM A & TEAM B ================= -->
-
-<table>
-
-<tr>
-
-<td align="left" width="330">
-
-<h3 align="center">👥 TEAM A</h3>
-
-Team A has four members. Everyone knows their role.
-The developer and tester communicate regularly.
-Team members help each other when they have problems.
-However, they sometimes finish tasks late.
-
-</td>
-
-<td align="left" width="330">
-
-<h3 align="center">👥 TEAM B</h3>
-
-Team B also has four members. They usually finish tasks on time,
-but team members do not communicate much.
-The team leader makes most decisions alone.
-Members usually work separately and rarely share ideas.
-
-</td>
-
-</tr>
-
-</table>
-
-
-<br>
-
-✨
-<img src="https://img.shields.io/badge/-PART_A:_COMPARE_THE_TEAMS-00C897?style=plastic"
-     height="36">
-✨
-
-<p><b>Choose Good or Poor for each teamwork factor.</b></p>
-
-<table>
-
-<tr>
-<th align="center">Teamwork Factor</th>
-<th align="center">Team A</th>
-<th align="center">Team B</th>
-</tr>
-
-<tr>
-<td><b>💬 Communication</b></td>
-<td align="center">Good / Poor</td>
-<td align="center">Good / Poor</td>
-</tr>
-
-<tr>
-<td><b>🎯 Clear roles</b></td>
-<td align="center">Good / Poor</td>
-<td align="center">Good / Poor</td>
-</tr>
-
-<tr>
-<td><b>🤝 Support</b></td>
-<td align="center">Good / Poor</td>
-<td align="center">Good / Poor</td>
-</tr>
-
-<tr>
-<td><b>⏰ Deadlines</b></td>
-<td align="center">Good / Poor</td>
-<td align="center">Good / Poor</td>
-</tr>
-
-</table>
-
-
-<br>
-
-✨
-<img src="https://img.shields.io/badge/-PART_B:_CHOOSE_THE_BETTER_TEAM-00C897?style=plastic"
-     height="36">
-✨
-
-<p><b>Which team is more effective? Complete the sentences.</b></p>
-
-<table>
-<tr>
-<td align="left" width="650">
-
-💭 I think <b>Team ______</b> is more effective because
-________________________________________________________.
+<!-- Rasmni jadvaldan tashqariga chiqardik va unga style="width: 100%;" berdik. max-width esa uning haddan tashqari cho'zilib ketishini open oldini oladi (optimal o'lcham) -->
+<img src="https://github.com/user-attachments/assets/b3a5c02c-633e-4606-a76d-320d6995cdb8" alt="A Developer's Refreshing Workday" style="width: 100%; max-width: 1000px; display: block; margin: 0 auto;">
 
 <br><br>
 
-⭐ They are good at
-________________________________________________________.
+<div align="center">
 
-<br><br>
+**Instruction:** *Write a 50–70 word paragraph using the 6 keywords below. Use at least 3 linking words for better flow. (Creating a picture or collage based on this topic is optional). (Quyidagi 6 ta kalit so‘zdan foydalanib, 50–70 so‘zli matn yozing. Matn mantiqiy bog‘liqligi uchun kamida 3 ta bog‘lovchi so‘zdan foydalaning. (Mavzu yuzasidan rasm yoki kollaj tayyorlash ixtiyoriy)).*
 
-🔧 However, they should improve
-________________________________________________________.
+| Keywords | Linking Words Bank |
+| :---: | :---: |
+| 📅 **Schedule** | First, Initially, Then |
+| 📋 **Task** | Subsequently, Also |
+| 📈 **Progress** | Moreover, However |
+| 🛠️ **Fix** | Despite, Consequently |
+| 💬 **Communication** | Therefore, Finally |
+| 🧠 **Experience** | |
 
-</td>
-</tr>
-</table>
-
-
-<br>
-
-✨
-<img src="https://img.shields.io/badge/-PART_C:_GIVE_ADVICE-00C897?style=plastic"
-     height="36">
-✨
-
-<p>
-<b>Give TWO suggestions to the weaker team.</b><br>
-<sub>Use <b>should</b>.</sub>
-</p>
-
-<table>
-<tr>
-<td align="left" width="620">
-
-🌿 1. They should __________________________________________.
-
-<br><br>
-
-🌿 2. They should __________________________________________.
-
-</td>
-</tr>
-</table>
-
+</div>
 
 <br>
 
-<img src="https://img.shields.io/badge/-MAKE_THE_BEST_TEAM!-00C897?style=plastic"
-     height="30">
+**Example:**
+*First, I start my morning with a healthy breakfast while reviewing my **Schedule**. Then, I arrive at the office and open my laptop to address every assigned **Task**. Also, I make good **Progress** on my project. However, I often have to **Fix** complex bugs. Finally, through constant **Communication** with my **team**, I gain valuable professional **Experience**.*
 
-<br><br>
+---
 
-<hr>
+<!-- Uzunligi va kengligi mutlaqo bir xil bo'lgan Canva va ChatGPT tugmalari -->
+<div align="center">
 
-<br>
-
-<a href="https://github.com/nargizaqodirova7277-cmyk/wiki-english-method/wiki/Module-2:-Teamwork">
-<img src="https://img.shields.io/badge/-BACK_TO_MASHG'ULOT_MENUSI-1B1464?style=plastic"
-     height="42">
+<a href="https://www.canva.com" target="_blank">
+  <img src="https://img.shields.io/badge/🎨_Canva-25408F?style=plastic" width="140" height="40">
 </a>
+&nbsp;&nbsp;&nbsp;&nbsp;
+<a href="https://chatgpt.com" target="_blank">
+  <img src="https://img.shields.io/badge/🤖_ChatGPT-10a37f?style=plastic" width="140" height="40">
+</a>
+
+</div>
+
+<br>
+
+### ⚠️ IMPORTANT INSTRUCTION FOR STUDENTS:
+
+<b>DO NOT EDIT THIS PAGE!</b>
+
+<b>To complete this task:</b>
+
+1. Click <b>"New Page"</b> in the right sidebar.
+2. Name the new page: <b>YourName-ConceptMap</b>.
+3. Copy the task above and paste it into your new page.
+4. Write your text and save it.
+
+<br>
+<hr>
+<br>
+
+<div align="center">
+
+<a href="https://github.com/nargizaqodirova7277-cmyk/wiki-english-method/wiki/Module-1-DiffLevels"><img src="https://img.shields.io/badge/-⬅️_BACK_TO_LEVELS_MENU-1B1464?style=for-the-badge&logo=github&logoColor=white" height="40"></a>
 
 </div>
 

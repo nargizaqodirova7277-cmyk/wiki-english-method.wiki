@@ -11,19 +11,19 @@
 <table align="center">
   <tr>
     <td align="center">
-      <a href="YOUR_LEVEL_1_URL"><img src="https://img.shields.io/badge/Level_1:_Beginner-DC3545?style=plastic&width=200" height="40"></a>
+      <a href="https://github.com/nargizaqodirova7277-cmyk/wiki-english-method/wiki/YOUR_LEVEL_1_URL"><img src="https://img.shields.io/badge/Level_1:_Beginner-DC3545?style=plastic&width=200" height="40"></a>
       <br><sub>(Boshlang'ich daraja)</sub>
     </td>
   </tr>
   <tr>
     <td align="center">
-      <a href="YOUR_LEVEL_2_URL"><img src="https://img.shields.io/badge/Level_2:_Intermediate-FFC107?style=plastic&width=200" height="40"></a>
+      <a href="https://github.com/nargizaqodirova7277-cmyk/wiki-english-method/wiki/YOUR_LEVEL_2_URL"><img src="https://img.shields.io/badge/Level_2:_Intermediate-FFC107?style=plastic&width=200" height="40"></a>
       <br><sub>(O'rta daraja)</sub>
     </td>
   </tr>
   <tr>
     <td align="center">
-      <a href="YOUR_LEVEL_3_URL"><img src="https://img.shields.io/badge/Level_3:_Advanced-28A745?style=plastic&width=200" height="40"></a>
+      <a href="https://github.com/nargizaqodirova7277-cmyk/wiki-english-method/wiki/YOUR_LEVEL_3_URL"><img src="https://img.shields.io/badge/Level_3:_Advanced-28A745?style=plastic&width=200" height="40"></a>
       <br><sub>(Ilg'or daraja)</sub>
     </td>
   </tr>

@@ -191,7 +191,3 @@ ____________
 </a>
 
 </div>
-
----
-
-[← Module 2 bo‘limlariga qaytish](Module-2:-Teamwork)
